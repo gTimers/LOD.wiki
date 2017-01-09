@@ -1,1 +1,1 @@
-These are <b style='color:red'>red words</b>
+hello world
